@@ -18,7 +18,7 @@ export function ReviewsSection() {
               accentWordIndex={3}
               size="lg"
               titleClassName="max-w-xl"
-              description="4.9 out of 5 across 713 Google reviews — the clearest signal of what training at STARS GYM is really like."
+              description="4.8 out of 5 across 520 Google reviews — the clearest signal of what training at XYZ GYM is really like."
             />
 
             <Reveal delay={0.2} className="mt-10 flex flex-wrap items-end gap-x-8 gap-y-6">
@@ -29,8 +29,8 @@ export function ReviewsSection() {
                   </span>
                   <div className="pb-1">
                     <StarRating score={site.rating.score} starClassName="h-4 w-4" />
-                    <p className="mt-2 font-mono text-[9px] uppercase tracking-[0.22em] text-fg-muted">
-                      713 Google reviews
+                    <p className="font-mono text-[9px] uppercase tracking-[0.18em] text-fg-muted">
+                      520 Google reviews
                     </p>
                   </div>
                 </div>
@@ -57,9 +57,9 @@ export function ReviewsSection() {
             <Reveal delay={0.15}>
               <Testimonial
                 placeholder
-                quote="Customer reviews will be showcased here once selected and verified from Google. Until then, every one of the 713 reviews can be read directly on the STARS GYM Google listing."
-                author="STARS GYM on Google"
-                meta="Tadepalle, Andhra Pradesh"
+                quote="Customer reviews will be showcased here once selected and verified from Google. Until then, every one of the 520 reviews can be read directly on the XYZ GYM Google listing."
+                author="XYZ GYM on Google"
+                meta="Springfield, Illinois"
               />
             </Reveal>
 
@@ -86,7 +86,7 @@ export function ReviewsSection() {
                 <div>
                   <p className="text-[12px] font-medium text-fg">Read reviews on Google</p>
                   <p className="font-mono text-[9px] uppercase tracking-[0.18em] text-fg-muted">
-                    Opens the STARS GYM listing
+                    Opens the XYZ GYM listing
                   </p>
                 </div>
               </div>
@@ -94,7 +94,7 @@ export function ReviewsSection() {
                 href={site.socials.googleReviews}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Open STARS GYM on Google"
+                aria-label="Open XYZ GYM on Google"
                 className="flex h-9 w-9 items-center justify-center rounded-full border border-line text-fg-2 transition-colors hover:border-accent hover:text-accent"
               >
                 <ArrowUpRight className="h-4 w-4" strokeWidth={1.5} />

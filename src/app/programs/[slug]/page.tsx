@@ -167,7 +167,7 @@ export default async function ProgramDetailPage({ params }: PageProps) {
               <Info className="mt-0.5 h-4 w-4 shrink-0 text-accent" strokeWidth={1.5} aria-hidden />
               <p className="text-[12px] leading-relaxed text-fg-muted">
                 Descriptions reflect general principles of this training style. Exact session
-                structure, schedule and coaching are confirmed by the STARS GYM team — no
+                structure, schedule and coaching are confirmed by the XYZ GYM team — no
                 gym-specific facilities or services are claimed here.
               </p>
             </Reveal>
@@ -224,7 +224,7 @@ export default async function ProgramDetailPage({ params }: PageProps) {
                   {program.name}
                 </span>
                 <span className="font-mono text-[9px] uppercase tracking-[0.24em] text-fg-muted">
-                  STARS GYM
+                  XYZ GYM
                 </span>
               </div>
             </div>

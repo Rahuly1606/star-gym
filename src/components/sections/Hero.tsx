@@ -14,7 +14,7 @@ import { Button } from "@/components/ui/Button";
 import { site } from "@/data/site";
 import { images } from "@/data/images";
 
-const letters = "STARS".split("");
+const letters = "XYZ".split("");
 
 export function Hero() {
   const reduce = useReducedMotion();
@@ -32,10 +32,10 @@ export function Hero() {
       return;
     }
     const onLoaded = () => setReady(true);
-    window.addEventListener("stars:loaded", onLoaded);
+    window.addEventListener("xyz:loaded", onLoaded);
     const fallback = window.setTimeout(() => setReady(true), 2800);
     return () => {
-      window.removeEventListener("stars:loaded", onLoaded);
+      window.removeEventListener("xyz:loaded", onLoaded);
       window.clearTimeout(fallback);
     };
   }, [reduce]);
@@ -56,7 +56,7 @@ export function Hero() {
     <section
       ref={heroRef}
       className="noise relative flex min-h-[100svh] flex-col overflow-hidden bg-ink"
-      aria-label="STARS GYM introduction"
+      aria-label="XYZ GYM introduction"
     >
       <div className="container-x flex flex-1 flex-col pb-8 pt-[104px] sm:pt-[112px] lg:pb-10">
         {/* Top meta row */}
@@ -71,7 +71,7 @@ export function Hero() {
             <p className="font-mono text-[9px] uppercase leading-relaxed tracking-[0.28em] text-fg-2 sm:text-[10px]">
               Fitness centre
               <span className="mx-2 text-fg-muted">/</span>
-              Tadepalle, AP
+              Springfield, IL
             </p>
           </motion.div>
 
@@ -122,7 +122,7 @@ export function Hero() {
               </motion.div>
               <div className="mt-3 flex items-center justify-between gap-4 border-t border-line pt-2.5">
                 <span className="font-mono text-[8px] uppercase tracking-[0.24em] text-fg-muted sm:text-[9px]">
-                  Inside STARS GYM
+                  Inside XYZ GYM
                 </span>
                 <span className="hidden font-mono text-[8px] uppercase tracking-[0.24em] text-fg-muted sm:block sm:text-[9px]">
                   Tadepalle / AP
@@ -185,14 +185,14 @@ export function Hero() {
             >
               <p className="max-w-sm text-[14px] leading-relaxed text-fg-2 sm:text-[15px] lg:text-right">
                 Push beyond your limits. Build strength, discipline and confidence
-                at STARS GYM, Tadepalle.
+                at XYZ GYM, Springfield.
               </p>
               <div className="flex w-full flex-col gap-3 sm:w-auto sm:flex-row">
                 <Button href="/programs" arrow="right">
                   Explore Programs
                 </Button>
                 <Button href="/membership#plans" variant="outline">
-                  Join STARS GYM
+                  Join XYZ GYM
                 </Button>
               </div>
             </motion.div>
@@ -216,7 +216,7 @@ export function Hero() {
             Scroll
           </Link>
           <p className="hidden font-mono text-[9px] uppercase tracking-[0.28em] text-fg-muted sm:block">
-            Mon–Sat · 6–11 AM / 4–9 PM
+            Mon–Fri · 5–11 AM / Sat–Sun 7–9 PM
           </p>
           <p className="font-mono text-[9px] uppercase tracking-[0.28em] text-fg-muted">
             {site.address.region}

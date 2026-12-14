@@ -27,7 +27,7 @@ export function StartCTA({
         className="pointer-events-none absolute -bottom-10 right-0 select-none font-mono text-[clamp(6rem,16vw,16rem)] font-bold uppercase leading-none tracking-tighter text-white/[0.04]"
         aria-hidden
       >
-        STARS
+        XYZ
       </span>
       <div className="container-x relative py-20 sm:py-24 lg:py-28">
         <div className="grid items-end gap-10 lg:grid-cols-12">
@@ -49,7 +49,7 @@ export function StartCTA({
           <div className="flex flex-col gap-4 lg:col-span-4 lg:items-end">
             <Reveal delay={0.24} className="flex w-full flex-col gap-3 sm:flex-row lg:justify-end">
               <Button href="/membership#plans" className="flex-1 sm:flex-none">
-                Join STARS GYM
+                Join XYZ GYM
               </Button>
               <a
                 href={whatsappHref()}

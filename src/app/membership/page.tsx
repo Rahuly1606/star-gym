@@ -16,7 +16,7 @@ import { pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata({
   title: "Membership",
   description:
-    "Monthly, quarterly and annual membership options at STARS GYM, Tadepalle. Contact the gym for current pricing and inclusions.",
+    "Monthly, quarterly and annual membership options at XYZ GYM, Springfield. Contact the gym for current pricing and inclusions.",
   path: "/membership",
 });
 
@@ -105,7 +105,7 @@ export default function MembershipPage() {
           </div>
           <Reveal delay={0.2}>
             <p className="mt-8 text-[11px] leading-relaxed text-fg-muted">
-              Prices, inclusions and joining formalities are confirmed by STARS GYM on call or
+              Prices, inclusions and joining formalities are confirmed by XYZ GYM on call or
               WhatsApp. Enquiring commits you to nothing.
             </p>
           </Reveal>
@@ -201,9 +201,7 @@ export default function MembershipPage() {
             <span>
               <span className="block font-mono text-[9px] uppercase tracking-[0.24em] text-fg-muted">Hours</span>
               <span className="mt-2 block text-[13px] leading-relaxed text-fg-2">
-                Mon–Sat · 6–11 AM / 4–9 PM
-                <br />
-                <span className="text-fg-muted">Sunday timings not published</span>
+                  Mon–Fri · 5 AM–11 PM / Sat–Sun 7 AM–9 PM
               </span>
             </span>
           </div>

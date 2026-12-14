@@ -10,7 +10,7 @@ import { pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata({
   title: "Programs",
   description:
-    "Strength training, cardio conditioning, functional fitness, weight training, flexibility and endurance — six training focuses at STARS GYM, Tadepalle.",
+    "Strength training, cardio conditioning, functional fitness, weight training, flexibility and endurance — six training focuses at XYZ GYM, Springfield.",
   path: "/programs",
 });
 
@@ -44,7 +44,7 @@ export default function ProgramsPage() {  return (
             <div className="lg:col-span-8">
               <Reveal className="mb-8 flex items-center gap-4">
                 <span className="h-px w-8 bg-accent" aria-hidden />
-                <span className="eyebrow-accent">Training at STARS GYM</span>
+                <span className="eyebrow-accent">Training at XYZ GYM</span>
               </Reveal>
               <h1 className="display text-[clamp(3rem,8.8vw,8.8rem)] leading-[0.85]">
                 <SplitText as="span" text="Train with" className="block text-fg" immediate />
@@ -106,7 +106,7 @@ export default function ProgramsPage() {  return (
             <p className="max-w-3xl text-[12px] leading-relaxed text-fg-muted">
               These six programs are proposed training focuses — general styles of training the
               gym can be queried about. Session formats, schedules, intensity and coaching are
-              confirmed directly by the STARS GYM team. Nothing here is presented as a verified,
+              confirmed directly by the XYZ GYM team. Nothing here is presented as a verified,
               separate service.
             </p>
           </Reveal>

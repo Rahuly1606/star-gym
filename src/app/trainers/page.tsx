@@ -12,7 +12,7 @@ import { pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata({
   title: "Trainers",
   description:
-    "The people behind your progress at STARS GYM, Tadepalle. Verified instructor profiles are being finalised — no fictional staff are presented.",
+    "The people behind your progress at XYZ GYM, Springfield. Verified instructor profiles are being finalised — no fictional staff are presented.",
   path: "/trainers",
 });
 
@@ -43,7 +43,7 @@ export default function TrainersPage() {
               </h1>
               <Reveal delay={0.3}>
                 <p className="mt-8 max-w-lg text-[15px] leading-relaxed text-fg-2">
-                  Great coaching is quiet, patient and personal. The STARS GYM coaching team is
+                  Great coaching is quiet, patient and personal. The XYZ GYM coaching team is
                   being profiled here — with verified names, experience and credentials only.
                 </p>
               </Reveal>
@@ -145,7 +145,7 @@ export default function TrainersPage() {
       <StartCTA
         eyebrow="Train with the team"
         title="Progress is coached."
-        description="Ask about training guidance, program selection and how the STARS GYM team can support your goals."
+        description="Ask about training guidance, program selection and how the XYZ GYM team can support your goals."
         accentWordIndex={1}
       />
     </>

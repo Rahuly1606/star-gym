@@ -68,6 +68,6 @@ export const gallery: GalleryItem[] = [
   },
 ];
 
-/** Gallery images are illustrative until real STARS GYM photography is supplied. */
+/** Gallery images are illustrative until real XYZ GYM photography is supplied. */
 export const galleryNote =
-  "Photography shown is illustrative. Actual STARS GYM photographs will replace it here.";
+  "Photography shown is illustrative. Actual XYZ GYM photographs will replace it here.";

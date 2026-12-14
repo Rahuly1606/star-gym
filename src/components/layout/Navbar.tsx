@@ -208,7 +208,7 @@ export function Navbar() {
                 transition={{ delay: 0.5, duration: 0.5 }}
               >
                 <Button href="/membership#plans" size="lg" className="w-full" onClick={() => setMenuOpen(false)}>
-                  Join STARS GYM
+                  Join XYZ GYM
                 </Button>
               </motion.div>
             </nav>
@@ -239,7 +239,7 @@ export function Navbar() {
                   </a>
                 </div>
                 <p className="font-mono text-[9px] uppercase tracking-[0.22em] text-fg-muted">
-                  Tadepalle · AP
+                  Springfield · IL
                 </p>
               </div>
             </motion.div>

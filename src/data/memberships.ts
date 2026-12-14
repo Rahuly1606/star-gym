@@ -26,7 +26,7 @@ export const memberships: MembershipPlan[] = [
     ],
     featured: false,
     enquiryMessage:
-      "Hello STARS GYM, I would like to enquire about the Monthly membership plan.",
+      "Hello XYZ GYM, I would like to enquire about the Monthly membership plan.",
   },
   {
     id: "quarterly",
@@ -42,7 +42,7 @@ export const memberships: MembershipPlan[] = [
     ],
     featured: true,
     enquiryMessage:
-      "Hello STARS GYM, I would like to enquire about the Quarterly membership plan.",
+      "Hello XYZ GYM, I would like to enquire about the Quarterly membership plan.",
   },
   {
     id: "annual",
@@ -58,7 +58,7 @@ export const memberships: MembershipPlan[] = [
     ],
     featured: false,
     enquiryMessage:
-      "Hello STARS GYM, I would like to enquire about the Annual membership plan.",
+      "Hello XYZ GYM, I would like to enquire about the Annual membership plan.",
   },
 ];
 

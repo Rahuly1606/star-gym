@@ -165,7 +165,7 @@ export function TrainerShowcase({ className }: { className?: string }) {
           <Info className="mt-0.5 h-4 w-4 shrink-0 text-accent" strokeWidth={1.5} aria-hidden />
           <p className="text-[11px] leading-relaxed text-fg-muted">
             Trainer profiles are clearly-labelled placeholders. Verified names, credentials and
-            biographies will be added by STARS GYM — no fictional staff are presented as real.
+            biographies will be added by XYZ GYM — no fictional staff are presented as real.
           </p>
         </div>
 

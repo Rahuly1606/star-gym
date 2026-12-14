@@ -38,7 +38,7 @@ export function CTASection() {
 
         <Reveal delay={0.3} className="mt-10 flex w-full flex-col items-center justify-center gap-3 sm:w-auto sm:flex-row">
           <Button href="/membership#plans" size="lg" className="w-full sm:w-auto">
-            Join STARS GYM
+            Join XYZ GYM
           </Button>
           <Button
             href={directionsHref}
@@ -53,7 +53,7 @@ export function CTASection() {
         </Reveal>
 
         <Reveal delay={0.4} className="mt-10 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 font-mono text-[9px] uppercase tracking-[0.24em] text-fg-muted">
-          <span>Mon–Sat · 6–11 AM / 4–9 PM</span>
+          <span>Mon–Fri · 5–11 AM / Sat–Sun 7–9 PM</span>
           <span className="hidden h-3 w-px bg-white/20 sm:block" aria-hidden />
           <span>{site.phone.display}</span>
         </Reveal>

@@ -22,7 +22,7 @@ export function AboutSection() {
           <div className="order-2 lg:order-1 lg:col-span-5 lg:pt-10">
             <Reveal className="mb-6 flex items-center gap-4">
               <span className="h-px w-8 bg-accent" aria-hidden />
-              <span className="eyebrow-accent">06 — About STARS GYM</span>
+              <span className="eyebrow-accent">06 — About XYZ GYM</span>
             </Reveal>
             <SplitText
               as="h2"
@@ -32,7 +32,7 @@ export function AboutSection() {
             />
             <Reveal delay={0.15}>
               <p className="mt-7 max-w-md text-[15px] leading-relaxed text-fg-2">
-                At STARS GYM, fitness is about more than lifting weights. It is about
+                At XYZ GYM, fitness is about more than lifting weights. It is about
                 building consistency, discipline, strength and confidence through every
                 workout.
               </p>
@@ -43,7 +43,7 @@ export function AboutSection() {
                   “Show up. Stay consistent. Become stronger.”
                 </p>
                 <footer className="mt-2 font-mono text-[9px] uppercase tracking-[0.26em] text-fg-muted">
-                  — The STARS GYM philosophy
+                  — The XYZ GYM philosophy
                 </footer>
               </blockquote>
             </Reveal>

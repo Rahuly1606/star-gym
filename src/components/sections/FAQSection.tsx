@@ -28,7 +28,7 @@ export function FAQSection() {
               <Reveal delay={0.15}>
                 <p className="mt-6 max-w-sm text-[15px] leading-relaxed text-fg-2">
                   Straight answers about membership, training and finding us — drawn only
-                  from confirmed STARS GYM information.
+                  from confirmed XYZ GYM information.
                 </p>
               </Reveal>
 

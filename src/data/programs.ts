@@ -23,7 +23,7 @@ export type Program = {
 /**
  * Proposed training categories.
  * These are presented as general training focuses — confirm availability,
- * scheduling and coaching with the STARS GYM team.
+ * scheduling and coaching with the XYZ GYM team.
  */
 export const programs: Program[] = [
   {
@@ -36,7 +36,7 @@ export const programs: Program[] = [
       "Progressive barbell and compound-lift work to develop real, usable strength — built on technique, patience and consistency.",
     longDescription: [
       "Strength training is the foundation of everything that follows. It teaches your body to produce force under control: the hinge, the squat, the press, the pull. Done well, it changes how you move, how you carry yourself and how far you can push.",
-      "At STARS GYM, the focus is on showing up, lifting with intent and letting the numbers climb over time. Every session is an investment in a stronger version of you.",
+      "At XYZ GYM, the focus is on showing up, lifting with intent and letting the numbers climb over time. Every session is an investment in a stronger version of you.",
     ],
     objectives: [
       "Learn and refine the core barbell movements",
@@ -193,4 +193,4 @@ export const programs: Program[] = [
 export const programBySlug = (slug: string) => programs.find((p) => p.slug === slug);
 
 export const programEnquiryMessage = (name: string) =>
-  `Hello STARS GYM, I would like to know more about your ${name} sessions.`;
+  `Hello XYZ GYM, I would like to know more about your ${name} sessions.`;

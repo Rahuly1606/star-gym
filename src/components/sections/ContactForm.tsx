@@ -135,10 +135,10 @@ export function ContactForm() {
 
   const composeMessage = (v: FormValues) => {
     const lines = [
-      "Hello STARS GYM, I would like to enquire.",
+      "Hello XYZ GYM, I would like to enquire.",
       "",
       `Name: ${v.name.trim()}`,
-      `Phone: +91 ${normalisePhone(v.phone)}`,
+      `Phone: ${normalisePhone(v.phone)}`,
     ];
     if (v.email.trim()) lines.push(`Email: ${v.email.trim()}`);
     lines.push(`Enquiry: ${v.enquiryType}`);

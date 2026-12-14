@@ -22,7 +22,7 @@ import { pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata({
   title: "About",
   description:
-    "STARS GYM is more than just a gym. A fitness centre in Tadepalle built on consistency, discipline, strength and confidence — beside Bank of Baroda on KLU Road.",
+    "XYZ GYM is more than just a gym. A premium fitness centre in Springfield built on consistency, discipline, strength and confidence.",
   path: "/about",
 });
 
@@ -77,15 +77,15 @@ export default function AboutPage() {
             <div className="lg:col-span-8">
               <Reveal className="mb-8 flex items-center gap-4">
                 <span className="h-px w-8 bg-accent" aria-hidden />
-                <span className="eyebrow-accent">About STARS GYM</span>
+                <span className="eyebrow-accent">About XYZ GYM</span>
               </Reveal>
               <h1 className="display text-[clamp(3.4rem,10.5vw,10.5rem)] leading-[0.82]">
                 <SplitText as="span" text="About" className="block text-outline" immediate />
-                <SplitText as="span" text="STARS." className="block text-accent" delay={0.15} immediate />
+                <SplitText as="span" text="XYZ." className="block text-accent" delay={0.15} immediate />
               </h1>
               <Reveal delay={0.35}>
                 <p className="mt-8 max-w-lg text-[15px] leading-relaxed text-fg-2 sm:text-base">
-                  A fitness centre in Tadepalle, Andhra Pradesh — built around one simple
+                  A fitness centre in Springfield, Illinois — built around one simple
                   idea: show up, work hard, and become stronger than yesterday.
                 </p>
               </Reveal>
@@ -100,7 +100,7 @@ export default function AboutPage() {
               />
               <div className="mt-3 flex items-center justify-between border-t border-line pt-2.5">
                 <span className="font-mono text-[9px] uppercase tracking-[0.24em] text-fg-muted">
-                  The floor / Tadepalle
+                  The floor / Springfield
                 </span>
                 <span className="flex items-center gap-1 font-mono text-[9px] uppercase tracking-[0.2em] text-fg-2">
                   <Star className="h-3 w-3 fill-accent text-accent" aria-hidden />
@@ -147,7 +147,7 @@ export default function AboutPage() {
           <div className="lg:col-span-7">
             <Reveal>
               <p className="text-[clamp(1.15rem,1.8vw,1.5rem)] leading-relaxed text-fg">
-                At STARS GYM, fitness is about more than lifting weights. It is about
+                At XYZ GYM, fitness is about more than lifting weights. It is about
                 building consistency, discipline, strength and confidence through every
                 workout.
               </p>
@@ -161,9 +161,8 @@ export default function AboutPage() {
             </Reveal>
             <Reveal delay={0.18}>
               <p className="mt-5 text-[15px] leading-relaxed text-fg-2">
-                STARS GYM sits just off KLU Road in Tadepalle, behind D-Mart and beside Bank of
-                Baroda — a short walk from KL University. It is a gym for students, professionals
-                and locals who want one thing: to train properly and see it pay off.
+                XYZ GYM is located at 123 Fitness Avenue in Downtown Springfield, near
+                Central Park — easy to reach from across the city.
               </p>
             </Reveal>
             <Reveal delay={0.24}>
@@ -172,7 +171,7 @@ export default function AboutPage() {
                   “Show up. Stay consistent. Become stronger.”
                 </p>
                 <footer className="mt-3 font-mono text-[9px] uppercase tracking-[0.26em] text-fg-muted">
-                  The STARS GYM philosophy
+                  The XYZ GYM philosophy
                 </footer>
               </blockquote>
             </Reveal>
@@ -190,7 +189,7 @@ export default function AboutPage() {
           />
           <div className="mt-3 flex items-center justify-between">
             <span className="font-mono text-[9px] uppercase tracking-[0.24em] text-fg-muted">
-              The STARS GYM environment
+              The XYZ GYM environment
             </span>
             <span className="font-mono text-[9px] uppercase tracking-[0.24em] text-fg-muted">
               Photography is illustrative
@@ -217,7 +216,7 @@ export default function AboutPage() {
             </div>
             <Reveal delay={0.15}>
               <p className="max-w-sm text-[14px] leading-relaxed text-fg-2">
-                Three principles shape everything that happens on the STARS GYM floor.
+                Three principles shape everything that happens on the XYZ GYM floor.
               </p>
             </Reveal>
           </div>
@@ -322,13 +321,12 @@ export default function AboutPage() {
             </Reveal>
             <SplitText
               as="h2"
-              text="On KLU Road."
+              text="On Fitness Avenue."
               className="display text-[clamp(2.4rem,4.6vw,4.6rem)] text-fg"
             />
             <Reveal delay={0.15}>
               <p className="mt-6 max-w-sm text-[15px] leading-relaxed text-fg-2">
-                Behind D-Mart, beside Bank of Baroda — easy to reach from KL University and
-                across Tadepalle.
+                Near Central Park in Downtown Springfield — easy to reach from across the city.
               </p>
             </Reveal>
             <Reveal delay={0.22} className="mt-8">
@@ -351,9 +349,8 @@ export default function AboutPage() {
               <Clock className="h-5 w-5 text-accent" strokeWidth={1.5} aria-hidden />
               <p className="mt-4 font-mono text-[9px] uppercase tracking-[0.24em] text-fg-muted">Hours</p>
               <div className="mt-2 space-y-1.5 text-[13px] leading-relaxed text-fg-2">
-                <p>Mon–Sat: 6:00–11:00 AM</p>
-                <p>Mon–Sat: 4:00–9:00 PM</p>
-                <p className="text-fg-muted">Sunday: timings not published — please call</p>
+                <p>Mon–Fri: 5:00 AM – 11:00 PM</p>
+                <p>Sat–Sun: 7:00 AM – 9:00 PM</p>
               </div>
             </div>
             <div className="bg-ink p-6 sm:p-7">

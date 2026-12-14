@@ -12,7 +12,7 @@ import { pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata({
   title: "Contact",
   description:
-    "Contact STARS GYM, Tadepalle. Call +91 98853 82525, message on WhatsApp, or send an enquiry. D-Mart backside, KLU Road, beside Bank of Baroda.",
+    "Contact XYZ GYM, Springfield. Call +1 (555) 123-4567, message on WhatsApp, or send an enquiry. 123 Fitness Avenue, Downtown Springfield.",
   path: "/contact",
 });
 
@@ -30,7 +30,7 @@ export default function ContactPage() {
             <div className="lg:col-span-7">
               <Reveal className="mb-8 flex items-center gap-4">
                 <span className="h-px w-8 bg-accent" aria-hidden />
-                <span className="eyebrow-accent">Contact STARS GYM</span>
+                <span className="eyebrow-accent">Contact XYZ GYM</span>
               </Reveal>
               <h1 className="display text-[clamp(3rem,8.6vw,8.4rem)] leading-[0.85]">
                 <SplitText as="span" text="Let's get" className="block text-fg" immediate />
@@ -139,11 +139,11 @@ export default function ContactPage() {
               <div className="mt-4 flex flex-col gap-2.5">
                 <a href={site.socials.instagram} target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 text-[13px] text-fg-2 transition-colors hover:text-accent">
                   <Instagram className="h-4 w-4" strokeWidth={1.5} aria-hidden /> Instagram
-                  <span className="ml-auto font-mono text-[9px] text-fg-muted">@stars_gym9</span>
+                  <span className="ml-auto font-mono text-[9px] text-fg-muted">@xyzgym</span>
                 </a>
                 <a href={site.socials.facebook} target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 text-[13px] text-fg-2 transition-colors hover:text-accent">
                   <Facebook className="h-4 w-4" strokeWidth={1.5} aria-hidden /> Facebook
-                  <span className="ml-auto font-mono text-[9px] text-fg-muted">STARS GYM</span>
+                  <span className="ml-auto font-mono text-[9px] text-fg-muted">XYZ GYM</span>
                 </a>
                 <a href={whatsappHref()} target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 text-[13px] text-fg-2 transition-colors hover:text-accent">
                   <WhatsAppIcon className="h-4 w-4" /> WhatsApp
@@ -158,7 +158,7 @@ export default function ContactPage() {
                 href={mapHref}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Open STARS GYM on Google Maps"
+                aria-label="Open XYZ GYM on Google Maps"
                 className="group relative block overflow-hidden border border-line bg-ink transition-colors duration-500 hover:border-strong"
               >
                 <div
@@ -190,10 +190,10 @@ export default function ContactPage() {
                       Find the gym
                     </p>
                     <p className="display mt-2 text-2xl text-fg transition-colors duration-300 group-hover:text-accent">
-                      KLU Road, Tadepalle
+                      Fitness Avenue, Springfield
                     </p>
                     <p className="mt-1 text-[12px] text-fg-2">
-                      Kunchanapalle · Andhra Pradesh 522501
+                      Downtown · Illinois 62701
                     </p>
                   </div>
                   <div className="mt-6 flex items-center justify-between border-t border-line pt-4">
@@ -219,8 +219,7 @@ export default function ContactPage() {
           <div className="flex items-start gap-4">
             <span className="mt-1 h-2 w-2 shrink-0 bg-accent" aria-hidden />
             <p className="max-w-xl text-[14px] leading-relaxed text-fg-2">
-              Visit during opening hours to see the floor in person. Sunday timings are not
-              published — please call before visiting on a Sunday.
+              Visit during opening hours to see the floor in person.
             </p>
           </div>
           <a

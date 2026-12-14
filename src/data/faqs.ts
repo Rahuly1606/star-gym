@@ -25,7 +25,7 @@ export const faqs: FAQItem[] = [
     category: "Membership & Pricing",
     question: "What membership plans are available?",
     answer:
-      "STARS GYM offers Monthly, Quarterly and Annual membership options. The exact inclusions for each plan are confirmed by the gym team when you enquire — pricing is shared directly at that stage.",
+      "XYZ GYM offers Monthly, Quarterly and Annual membership options. The exact inclusions for each plan are confirmed by the gym team when you enquire — pricing is shared directly at that stage.",
   },
   {
     id: "pricing",
@@ -43,9 +43,9 @@ export const faqs: FAQItem[] = [
   {
     id: "location",
     category: "Location & Contact",
-    question: "Where is STARS GYM located?",
+    question: "Where is XYZ GYM located?",
     answer:
-      "STARS GYM is at D-Mart backside, KLU Road, beside Bank of Baroda, Kunchanapalle, Tadepalle, Andhra Pradesh 522501 — close to KL University.",
+      "XYZ GYM is at 123 Fitness Avenue, near Central Park, Downtown Springfield, Illinois 62701.",
     links: [{ label: "Open in Google Maps", href: site.socials.googleMaps, external: true }],
   },
   {
@@ -53,9 +53,7 @@ export const faqs: FAQItem[] = [
     category: "Location & Contact",
     question: "What are the opening hours?",
     answer:
-      "Monday to Saturday: 6:00 AM – 11:00 AM and 4:00 PM – 9:00 PM. Sunday timings are not published online — please call " +
-      site.phone.display +
-      " to confirm before visiting.",
+      "Monday to Friday: 5:00 AM – 11:00 PM. Saturday to Sunday: 7:00 AM – 9:00 PM.",
   },
   {
     id: "contact",
@@ -64,7 +62,7 @@ export const faqs: FAQItem[] = [
     answer:
       "Call " +
       site.phone.display +
-      ", message on WhatsApp, or send an enquiry via the contact page. STARS GYM is also on Instagram and Facebook.",
+      ", message on WhatsApp, or send an enquiry via the contact page. XYZ GYM is also on Instagram and Facebook.",
     links: [
       { label: "Call", href: `tel:${site.phone.tel}` },
       { label: "Instagram", href: site.socials.instagram, external: true },
@@ -76,7 +74,7 @@ export const faqs: FAQItem[] = [
     category: "Location & Contact",
     question: "How can I get directions?",
     answer:
-      "Open the gym in Google Maps for turn-by-turn directions. If you are coming from KL University, STARS GYM sits just off KLU Road, behind D-Mart and beside Bank of Baroda.",
+      "Open the gym in Google Maps for turn-by-turn directions. XYZ GYM is at 123 Fitness Avenue, near Central Park in Downtown Springfield.",
     links: [{ label: "Get directions", href: site.socials.googleDirections, external: true }],
   },
   {
@@ -91,7 +89,7 @@ export const faqs: FAQItem[] = [
     category: "Training & Programs",
     question: "How do I choose the right training focus?",
     answer:
-      "Start with what you want most: strength, stamina, mobility or overall fitness. Then speak to the STARS GYM team about your goals — they can guide you towards a suitable starting point.",
+      "Start with what you want most: strength, stamina, mobility or overall fitness. Then speak to the XYZ GYM team about your goals — they can guide you towards a suitable starting point.",
     links: [
       { label: "Enquire about training", href: `/contact?type=training` },
     ],

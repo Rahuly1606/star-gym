@@ -15,19 +15,18 @@ import { localBusinessJsonLd } from "@/lib/seo";
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "STARS GYM — Premium Fitness Centre in Tadepalle, Andhra Pradesh",
-    template: "%s — STARS GYM",
+    default: "XYZ GYM — Premium Fitness Centre in Springfield",
+    template: "%s — XYZ GYM",
   },
   description:
-    "STARS GYM is a 4.9-rated fitness centre in Tadepalle, Andhra Pradesh. Strength, conditioning, functional training and more. Built to be stronger.",
+    "XYZ GYM is a 4.8-rated fitness centre in Springfield, Illinois. Strength, conditioning, functional training and more. Built to be stronger.",
   applicationName: site.name,
   keywords: [
-    "STARS GYM",
-    "gym in Tadepalle",
-    "fitness centre Tadepalle",
-    "gym near KL University",
-    "gym Kunchanapalle",
-    "gym Vijayawada",
+    "XYZ GYM",
+    "gym in Springfield",
+    "fitness centre Springfield",
+    "gym Illinois",
+    "gym downtown Springfield",
   ],
   authors: [{ name: site.name }],
   creator: site.name,
@@ -36,14 +35,14 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_IN",
     siteName: site.name,
-    title: "STARS GYM — Built To Be Stronger",
+    title: "XYZ GYM — Built To Be Stronger",
     description:
-      "A premium fitness centre in Tadepalle, Andhra Pradesh. 4.9★ from 713 Google reviews.",
+      "A premium fitness centre in Springfield, Illinois. 4.8★ from 520 Google reviews.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "STARS GYM — Built To Be Stronger",
-    description: "A premium fitness centre in Tadepalle, Andhra Pradesh.",
+    title: "XYZ GYM — Built To Be Stronger",
+    description: "A premium fitness centre in Springfield, Illinois.",
   },
   icons: {
     icon: "/icon.svg",

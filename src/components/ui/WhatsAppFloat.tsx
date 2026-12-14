@@ -27,7 +27,7 @@ export function WhatsAppFloat() {
           href={whatsappHref()}
           target="_blank"
           rel="noopener noreferrer"
-          aria-label="Chat with STARS GYM on WhatsApp"
+          aria-label="Chat with XYZ GYM on WhatsApp"
           className="group fixed bottom-4 right-4 z-[60] flex items-center gap-0 sm:bottom-6 sm:right-6"
           initial={reduce ? { opacity: 1 } : { opacity: 0, scale: 0.8 }}
           animate={{ opacity: 1, scale: 1 }}

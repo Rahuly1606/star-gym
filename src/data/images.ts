@@ -1,7 +1,7 @@
 /**
  * Central image registry.
  * Every photograph used across the site is referenced from here, so the entire
- * visual library can be replaced with real STARS GYM photography in one place.
+ * visual library can be replaced with real XYZ GYM photography in one place.
  *
  * Current images: carefully selected royalty-free photographs (Unsplash).
  * To use real gym photos, replace `src` with a path such as `/images/hero.jpg`

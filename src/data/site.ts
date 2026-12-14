@@ -1,5 +1,5 @@
 /**
- * Central business data for STARS GYM.
+ * Central business data for XYZ GYM.
  * Everything here is verified information supplied by the gym.
  * Unknown values are intentionally left as `null` / enquiry-based copy — do not invent.
  */

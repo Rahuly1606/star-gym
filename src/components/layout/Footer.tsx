@@ -24,7 +24,7 @@ export function Footer() {
           <div className="col-span-2 md:col-span-4 lg:col-span-4">
             <Logo />
             <p className="mt-6 max-w-xs text-[14px] leading-relaxed text-fg-2">
-              A fitness centre in Tadepalle built around one idea — show up, work
+              A fitness centre in Springfield built around one idea — show up, work
               hard and become stronger than yesterday.
             </p>
             <div className="mt-6 flex items-center gap-3">
@@ -39,7 +39,7 @@ export function Footer() {
                 href={site.socials.instagram}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="STARS GYM on Instagram"
+                aria-label="XYZ GYM on Instagram"
                 className="flex h-10 w-10 items-center justify-center rounded-full border border-line text-fg-2 transition-colors hover:border-accent hover:text-accent"
               >
                 <Instagram className="h-4 w-4" strokeWidth={1.5} />
@@ -48,7 +48,7 @@ export function Footer() {
                 href={site.socials.facebook}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="STARS GYM on Facebook"
+                aria-label="XYZ GYM on Facebook"
                 className="flex h-10 w-10 items-center justify-center rounded-full border border-line text-fg-2 transition-colors hover:border-accent hover:text-accent"
               >
                 <Facebook className="h-4 w-4" strokeWidth={1.5} />
@@ -57,7 +57,7 @@ export function Footer() {
                 href={whatsappHref()}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="STARS GYM on WhatsApp"
+                aria-label="XYZ GYM on WhatsApp"
                 className="flex h-10 w-10 items-center justify-center rounded-full border border-line text-fg-2 transition-colors hover:border-accent hover:text-accent"
               >
                 <WhatsAppIcon className="h-4 w-4" />
@@ -151,7 +151,7 @@ export function Footer() {
               href="/membership#plans"
               className="mt-2 inline-flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.2em] text-accent underline-offset-4 hover:underline"
             >
-              Join STARS GYM
+              Join XYZ GYM
               <ArrowUpRight className="h-3.5 w-3.5" strokeWidth={1.75} />
             </Link>
           </div>
@@ -160,7 +160,7 @@ export function Footer() {
         {/* Oversized wordmark */}
         <div className="relative select-none border-t border-line pt-8 sm:pt-10" aria-hidden="true">
           <SplitText
-            text="STARS GYM"
+            text="XYZ GYM"
             className="display block whitespace-nowrap text-[15.2vw] leading-[0.78] text-accent"
             wordClassName="pb-[0.04em]"
             stagger={0.12}

@@ -13,9 +13,9 @@ import { CTASection } from "@/components/sections/CTASection";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
-  title: "STARS GYM — Premium Fitness Centre in Tadepalle, Andhra Pradesh",
+  title: "XYZ GYM — Premium Fitness Centre in Springfield",
   description:
-    "Train hard, stay consistent, become stronger. STARS GYM is a 4.9-rated fitness centre in Tadepalle with strength, cardio, functional and mobility training.",
+    "Train hard, stay consistent, become stronger. XYZ GYM is a 4.8-rated fitness centre in Springfield with strength, cardio, functional and mobility training.",
   path: "/",
 });
 

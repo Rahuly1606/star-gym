@@ -11,7 +11,7 @@ export function MembershipSection() {
           eyebrow="08 — Membership"
           title="Choose your membership."
           accentWordIndex={1}
-          description="Three ways to commit to your training. Pricing and inclusions are shared directly by the STARS GYM team — nothing on this site is invented."
+          description="Three ways to commit to your training. Pricing and inclusions are shared directly by the XYZ GYM team — nothing on this site is invented."
           link={{ label: "Membership details", href: "/membership" }}
         />
 

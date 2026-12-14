@@ -85,7 +85,7 @@ export function ProgramsShowcase() {
             </ul>
             <p className="mt-6 max-w-xs text-[11px] leading-relaxed text-fg-muted">
               Proposed training focuses. Session formats and availability are confirmed
-              by the STARS GYM team at enquiry.
+              by the XYZ GYM team at enquiry.
             </p>
           </div>
 
@@ -127,7 +127,7 @@ export function ProgramsShowcase() {
               <div className="absolute left-5 top-5 flex items-center gap-2 bg-ink/60 px-3 py-1.5 backdrop-blur-sm sm:left-6 sm:top-6">
                 <span className="h-1.5 w-1.5 animate-pulse bg-accent" aria-hidden />
                 <span className="font-mono text-[9px] uppercase tracking-[0.22em] text-fg">
-                  STARS GYM / Training focus
+                  XYZ GYM / Training focus
                 </span>
               </div>
               <span className="absolute right-5 top-5 font-mono text-[11px] tracking-[0.2em] text-fg-2 sm:right-6 sm:top-6">

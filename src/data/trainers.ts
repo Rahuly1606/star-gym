@@ -4,7 +4,7 @@ import { images, type Img } from "./images";
  * Instructor profile slots.
  *
  * IMPORTANT: No real trainer names, qualifications or biographies have been
- * supplied by STARS GYM. These entries are honest, clearly-labelled editable
+ * supplied by XYZ GYM. These entries are honest, clearly-labelled editable
  * slots — never present fictional people as genuine employees.
  *
  * When real data is supplied, fill `name`, `role`, `bio`, `expertise`,
@@ -30,7 +30,7 @@ export const trainers: Trainer[] = [
     role: "Instructor profile — to be confirmed",
     experience: null,
     expertise: ["Specialisation to be confirmed"],
-    bio: "This slot is reserved for a member of the STARS GYM coaching team. Name, experience, specialisation and certifications will be published here once confirmed by the gym.",
+    bio: "This slot is reserved for a member of the XYZ GYM coaching team. Name, experience, specialisation and certifications will be published here once confirmed by the gym.",
     image: images.trainerSlot1,
     isPlaceholder: true,
   },
@@ -52,7 +52,7 @@ export const trainers: Trainer[] = [
     role: "Instructor profile — to be confirmed",
     experience: null,
     expertise: ["Specialisation to be confirmed"],
-    bio: "A place held for the people who coach on the STARS GYM floor. Their story, approach and credentials will appear here when supplied.",
+    bio: "A place held for the people who coach on the XYZ GYM floor. Their story, approach and credentials will appear here when supplied.",
     image: images.trainerSlot3,
     isPlaceholder: true,
   },

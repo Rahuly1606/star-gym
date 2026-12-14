@@ -9,7 +9,7 @@ export function TrainersSection() {
           eyebrow="07 — Instructors"
           title="Meet our instructors."
           accentWordIndex={2}
-          description="The people behind the progress. Verified profiles for the STARS GYM coaching team are being finalised — until then, each slot below is clearly marked as awaiting details."
+          description="The people behind the progress. Verified profiles for the XYZ GYM coaching team are being finalised — until then, each slot below is clearly marked as awaiting details."
           link={{ label: "Trainers page", href: "/trainers" }}
         />
         <TrainerShowcase className="mt-14 lg:mt-20" />

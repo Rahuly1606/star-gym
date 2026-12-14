@@ -60,10 +60,10 @@ export function BenefitsSection() {
               />
               <div className="mt-5 flex items-center justify-between border-t border-line pt-4">
                 <span className="font-mono text-[9px] uppercase tracking-[0.24em] text-fg-muted">
-                  The STARS GYM training floor
+                  The XYZ GYM training floor
                 </span>
                 <span className="font-mono text-[9px] uppercase tracking-[0.24em] text-fg-muted">
-                  Tadepalle / AP
+                  Springfield / IL
                 </span>
               </div>
             </div>
@@ -83,7 +83,7 @@ export function BenefitsSection() {
             />
             <Reveal delay={0.15}>
               <p className="mt-6 max-w-lg text-[15px] leading-relaxed text-fg-2">
-                Training at STARS GYM is not just about what happens under the bar. It is
+                Training at XYZ GYM is not just about what happens under the bar. It is
                 a practice in consistency, discipline and self-belief — benefits that
                 follow you out of the gym.
               </p>

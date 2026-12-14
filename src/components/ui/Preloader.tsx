@@ -6,7 +6,7 @@ import { site } from "@/data/site";
 
 /**
  * Branded preloader — shown on initial load. It reveals the wordmark,
- * sweeps a hairline progress rule, then clips away and fires `stars:loaded`
+ * sweeps a hairline progress rule, then clips away and fires `xyz:loaded`
  * so the hero timeline can begin in sync.
  */
 export function Preloader() {
@@ -17,7 +17,7 @@ export function Preloader() {
     const finish = () => {
       setVisible(false);
       document.documentElement.dataset.loaded = "true";
-      window.dispatchEvent(new Event("stars:loaded"));
+      window.dispatchEvent(new Event("xyz:loaded"));
     };
 
     if (reduce) {
@@ -89,7 +89,7 @@ export function Preloader() {
             animate={{ opacity: 1 }}
             transition={{ delay: 0.45, duration: 0.5 }}
           >
-            Tadepalle · Andhra Pradesh
+            Springfield · Illinois
           </motion.p>
         </motion.div>
       )}

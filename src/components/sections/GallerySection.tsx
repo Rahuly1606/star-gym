@@ -24,9 +24,9 @@ export function GallerySection() {
       <div className="container-x">
         <SectionHeading
           eyebrow="09 — Inside the gym"
-          title="Inside STARS GYM."
+          title="Inside XYZ GYM."
           accentWordIndex={1}
-          description="The atmosphere of the floor — light, steel and effort. Photography is illustrative until official STARS GYM photos are supplied."
+          description="The atmosphere of the floor — light, steel and effort. Photography is illustrative until official XYZ GYM photos are supplied."
         />
 
         <div className="mt-14 columns-2 gap-3 sm:gap-4 lg:mt-20 lg:columns-3">
