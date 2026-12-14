@@ -5,49 +5,49 @@
  */
 
 export const site = {
-  name: "STARS GYM",
-  legalName: "STARS GYM",
-  wordmark: "STARS",
+  name: "XYZ GYM",
+  legalName: "XYZ GYM",
+  wordmark: "XYZ",
   wordmarkSuffix: "GYM",
   category: "Fitness Centre",
   tagline: "Train hard. Stay consistent. Become stronger.",
   description:
-    "STARS GYM is a fitness centre in Tadepalle, Andhra Pradesh. Push beyond your limits and build strength, discipline and confidence.",
+    "XYZ GYM is a premium fitness centre in Springfield. Push beyond your limits and build strength, discipline and confidence.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
   address: {
-    street: "D-Mart backside, KLU Road, beside Bank of Baroda",
-    locality: "Kunchanapalle, Tadepalle",
-    region: "Andhra Pradesh",
-    postalCode: "522501",
-    country: "IN",
-    full: "D-Mart backside, KLU Road, beside Bank of Baroda, Kunchanapalle, Tadepalle, Andhra Pradesh 522501, India",
+    street: "123 Fitness Avenue, near Central Park",
+    locality: "Downtown, Springfield",
+    region: "Illinois",
+    postalCode: "62701",
+    country: "US",
+    full: "123 Fitness Avenue, near Central Park, Downtown, Springfield, Illinois 62701, USA",
   },
   phone: {
-    display: "+91 98853 82525",
-    tel: "+919885382525",
-    whatsapp: "919885382525",
+    display: "+1 (555) 123-4567",
+    tel: "+15551234567",
+    whatsapp: "15551234567",
   },
   rating: {
-    score: 4.9,
-    reviews: 713,
-    daysOpen: 6,
+    score: 4.8,
+    reviews: 520,
+    daysOpen: 7,
   },
   hours: [
-    { days: "Monday – Saturday", windows: ["6:00 AM – 11:00 AM", "4:00 PM – 9:00 PM"] },
-    { days: "Sunday", windows: ["Timings not published — please call"] },
+    { days: "Monday – Friday", windows: ["5:00 AM – 11:00 PM"] },
+    { days: "Saturday – Sunday", windows: ["7:00 AM – 9:00 PM"] },
   ],
   socials: {
-    instagram: "https://www.instagram.com/stars_gym9/",
-    facebook: "https://www.facebook.com/p/STARS-GYM-tadepalli-100054458919937/",
+    instagram: "https://www.instagram.com/xyzgym/",
+    facebook: "https://www.facebook.com/xyzgym/",
     googleMaps:
-      "https://www.google.com/maps/search/?api=1&query=STARS%20GYM%20KLU%20Road%20Tadepalle%20Andhra%20Pradesh%20522501",
+      "https://www.google.com/maps/search/?api=1&query=XYZ%20GYM%20Springfield%20Illinois",
     googleDirections:
-      "https://www.google.com/maps/dir/?api=1&destination=STARS%20GYM%20KLU%20Road%20Tadepalle%20Andhra%20Pradesh%20522501",
+      "https://www.google.com/maps/dir/?api=1&destination=XYZ%20GYM%20Springfield%20Illinois",
     googleReviews:
-      "https://www.google.com/maps/search/?api=1&query=STARS%20GYM%20Tadepalle",
+      "https://www.google.com/maps/search/?api=1&query=XYZ%20GYM%20Springfield",
   },
   whatsappMessage:
-    "Hello STARS GYM, I would like to know more about your membership plans.",
+    "Hello XYZ GYM, I would like to know more about your membership plans.",
 } as const;
 
 export const navItems = [
